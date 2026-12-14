@@ -1,0 +1,2 @@
+controller: task=1001 status=success expectations=1.000,1.000 shots=200 counts=2
+worker: backend=device executed task 1001

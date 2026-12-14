@@ -1,0 +1,4 @@
+case,expected,observed
+Simulation,sim,sim
+Mock device,mock_device,mock_device
+Device plugin,device,device

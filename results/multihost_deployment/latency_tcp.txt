@@ -1,0 +1,52 @@
+[node1:14552] mca: base: components_register: registering framework btl components
+[node1:14552] mca: base: components_register: found loaded component self
+[node1:14552] mca: base: components_register: component self register function successful
+[node1:14552] mca: base: components_register: found loaded component tcp
+[node1:14552] mca: base: components_register: component tcp register function successful
+[node1:14552] mca: base: components_open: opening btl components
+[node1:14552] mca: base: components_open: found loaded component self
+[node1:14552] mca: base: components_open: component self open function successful
+[node1:14552] mca: base: components_open: found loaded component tcp
+[node1:14552] mca: base: components_open: component tcp open function successful
+[node1:14552] select: initializing btl component self
+[node1:14552] select: init of component self returned success
+[node1:14552] select: initializing btl component tcp
+[node1:14552] select: init of component tcp returned success
+[node2:13852] mca: base: components_register: registering framework btl components
+[node2:13852] mca: base: components_register: found loaded component self
+[node2:13852] mca: base: components_register: component self register function successful
+[node2:13852] mca: base: components_register: found loaded component tcp
+[node2:13852] mca: base: components_register: component tcp register function successful
+[node2:13852] mca: base: components_open: opening btl components
+[node2:13852] mca: base: components_open: found loaded component self
+[node2:13852] mca: base: components_open: component self open function successful
+[node2:13852] mca: base: components_open: found loaded component tcp
+[node2:13852] mca: base: components_open: component tcp open function successful
+[node2:13852] select: initializing btl component self
+[node2:13852] select: init of component self returned success
+[node2:13852] select: initializing btl component tcp
+[node2:13852] select: init of component tcp returned success
+[node1:14552] mca: bml: Using self btl for send to [[63978,1],0] on node node1
+[node2:13852] mca: bml: Using self btl for send to [[63978,1],1] on node node2
+[node2:13852] mca: bml: Using tcp btl for send to [[63978,1],0] on node node1
+[node2:13852] btl: tcp: attempting to connect() to [[63978,1],0] address 10.0.0.1 on port 1024
+[node2:13852] btl:tcp: connect() to 10.0.0.1:1024 completed (complete_connect), sending connect ACK
+[node1:14552] btl:tcp: now connected to 10.0.0.2, process [[63978,1],1]
+[node1:14552] mca: bml: Using tcp btl for send to [[63978,1],1] on node node2
+8,61.463,88.904,115.844
+64,61.815,88.987,119.618
+256,62.222,87.389,119.458
+1024,62.086,81.368,98.095
+4096,95.828,131.107,141.969
+16384,165.766,203.564,208.104
+65536,545.471,613.763,628.181
+262144,1340.709,1534.060,1564.362
+1048576,4536.311,4990.039,5092.075
+[node1:14552] mca: base: close: component self closed
+[node1:14552] mca: base: close: unloading component self
+[node1:14552] mca: base: close: component tcp closed
+[node1:14552] mca: base: close: unloading component tcp
+[node2:13852] mca: base: close: component self closed
+[node2:13852] mca: base: close: unloading component self
+[node2:13852] mca: base: close: component tcp closed
+[node2:13852] mca: base: close: unloading component tcp

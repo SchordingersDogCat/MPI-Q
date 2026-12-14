@@ -1,0 +1,19 @@
+hostname: node1
+date_utc: Sat Dec 12 09:46:21 UTC 2026
+Linux node1 5.15.0-126-generic #136-Ubuntu SMP Wed Nov 6 10:38:22 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+Architecture:                         x86_64
+CPU(s):                               8
+Model name:                           Intel(R) Xeon(R) Platinum 8255C CPU @ 2.50GHz
+Thread(s) per core:                   1
+Core(s) per socket:                   8
+Socket(s):                            1
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       304Mi        12Gi       2.0Mi       1.9Gi        14Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        40G   13G   25G  35% /
+mpirun (Open MPI) 4.1.2
+
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.4) 11.4.0
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.0.0.1/20 metric 100 fe80::1/64 

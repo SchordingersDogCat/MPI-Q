@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a reproducible problem in MPI-Q
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not report security vulnerabilities here. See SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: MPI-Q version or commit
+      placeholder: "3.1.5 or commit hash"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, compiler, MPI implementation/version, CPU count, and build type.
+      placeholder: "Ubuntu 22.04, gcc 11, OpenMPI 4.1.2, 12 vCPU, RelWithDebInfo"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Minimal commands, configuration, and source excerpt needed to reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+      description: Include the relevant output or assert/error text.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: This report is not a security vulnerability.
+          required: true

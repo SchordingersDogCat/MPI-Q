@@ -1,0 +1,17 @@
+{
+  "world_size": 2,
+  "log_level": "info",
+  "participants": [
+    {
+      "rank": 0,
+      "kind": "classical",
+      "backend": "none"
+    },
+    {
+      "rank": 1,
+      "kind": "quantum",
+      "backend": "device",
+      "qrank": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+sampling: ghz_statevector_fidelity=1.000000000
+sampling: strong mode total_requested=13860000 total_used=13860000 shots_per_worker=6930000 workers=2
+sampling worker phase round=0 compute_ms=162.165482 compute_end_ms=32207556.494179
+sampling round 0: total=13860000 expected=13860000 task_bytes=196 distinct=2 elapsed=166.406ms ghz_counts=pass 0=6933265 ff=6926735
+sampling phase round=0 total_ms=166.406400 build_ms=0.004036 bcast_len_ms=0.003630 bcast_task_ms=0.001889 gather_ms=166.396538 verify_ms=0.000307 gather_start_ms=32207394.328414 gather_end_ms=32207560.724952
+sampling worker phase round=0 compute_ms=166.372268 compute_end_ms=32207560.704001
+sampling worker phase round=1 compute_ms=160.865822 compute_end_ms=32207721.664485
+sampling worker phase round=1 compute_ms=170.719468 compute_end_ms=32207731.518685
+sampling round 1: total=13860000 expected=13860000 task_bytes=196 distinct=2 elapsed=170.754ms ghz_counts=pass 0=6930582 ff=6929418
+sampling phase round=1 total_ms=170.754057 build_ms=0.004536 bcast_len_ms=0.004601 bcast_task_ms=0.000706 gather_ms=170.743881 verify_ms=0.000333 gather_start_ms=32207560.788875 gather_end_ms=32207731.532756
+sampling worker phase round=2 compute_ms=168.129576 compute_end_ms=32207899.723806
+sampling worker phase round=2 compute_ms=178.642362 compute_end_ms=32207910.243143
+sampling round 2: total=13860000 expected=13860000 task_bytes=196 distinct=2 elapsed=178.676ms ghz_counts=pass 0=6933137 ff=6926863
+sampling phase round=2 total_ms=178.675846 build_ms=0.005826 bcast_len_ms=0.005826 bcast_task_ms=0.001137 gather_ms=178.662724 verify_ms=0.000333 gather_start_ms=32207731.593084 gather_end_ms=32207910.255808
+sampling worker phase round=3 compute_ms=160.144667 compute_end_ms=32208070.483466
+sampling worker phase round=3 compute_ms=174.167034 compute_end_ms=32208084.506771
+sampling round 3: total=13860000 expected=13860000 task_bytes=196 distinct=2 elapsed=174.204ms ghz_counts=pass 0=6931675 ff=6928325
+sampling phase round=3 total_ms=174.203988 build_ms=0.005613 bcast_len_ms=0.005882 bcast_task_ms=0.000954 gather_ms=174.191229 verify_ms=0.000310 gather_start_ms=32207910.331728 gather_end_ms=32208084.522957

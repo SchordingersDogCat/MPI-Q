@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake ninja-build \
+            openmpi-bin libopenmpi-dev
+
+      - name: Configure
+        run: |
+          cmake -S . -B build-cmake -G Ninja \
+            -DCMAKE_C_COMPILER=mpicc \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DMPIQ_BUILD_TESTS=ON \
+            -DMPIQ_BUILD_EXAMPLES=ON
+
+      - name: Build
+        run: cmake --build build-cmake -j 4
+
+      - name: Test
+        env:
+          OMPI_MCA_rmaps_base_oversubscribe: "1"
+          OMPI_ALLOW_RUN_AS_ROOT: "0"
+        run: ctest --test-dir build-cmake --output-on-failure --timeout 300

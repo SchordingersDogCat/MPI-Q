@@ -1,0 +1,112 @@
+ Data for JOB [17557,1] offset 0 Total slots allocated 12
+
+ ========================   JOB MAP   ========================
+
+ Data for node: node1	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 0 Bound: socket 0[core 0[hwt 0]]:[B/././././././.]
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 4 Bound: socket 0[core 1[hwt 0]]:[./B/./././././.]
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 8 Bound: socket 0[core 2[hwt 0]]:[././B/././././.]
+
+ Data for node: node2	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 5 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 9 Bound: N/A
+
+ Data for node: node3	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 10 Bound: N/A
+
+ Data for node: node4	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 3 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 11 Bound: N/A
+
+ =============================================================
+ Data for JOB [17557,1] offset 0 Total slots allocated 12
+
+ ========================   JOB MAP   ========================
+
+ Data for node: node1	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 8 Bound: N/A
+
+ Data for node: node2	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 1 Bound: socket 0[core 0[hwt 0]]:[B/././././././.]
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 5 Bound: socket 0[core 1[hwt 0]]:[./B/./././././.]
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 9 Bound: socket 0[core 2[hwt 0]]:[././B/././././.]
+
+ Data for node: node3	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 10 Bound: N/A
+
+ Data for node: node4	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 3 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 11 Bound: N/A
+
+ =============================================================
+ Data for JOB [17557,1] offset 0 Total slots allocated 12
+ Data for JOB [17557,1] offset 0 Total slots allocated 12
+
+ ========================   JOB MAP   ========================
+
+ Data for node: node1	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 8 Bound: N/A
+
+ Data for node: node2	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 5 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 9 Bound: N/A
+
+ Data for node: node3	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 10 Bound: N/A
+
+ Data for node: node4	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 3 Bound: socket 0[core 0[hwt 0]]:[B/././././././.]
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 7 Bound: socket 0[core 1[hwt 0]]:[./B/./././././.]
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 11 Bound: socket 0[core 2[hwt 0]]:[././B/././././.]
+
+ =============================================================
+
+ ========================   JOB MAP   ========================
+
+ Data for node: node1	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 8 Bound: N/A
+
+ Data for node: node2	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 5 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 9 Bound: N/A
+
+ Data for node: node3	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 2 Bound: socket 0[core 0[hwt 0]]:[B/././././././.]
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 6 Bound: socket 0[core 1[hwt 0]]:[./B/./././././.]
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 10 Bound: socket 0[core 2[hwt 0]]:[././B/././././.]
+
+ Data for node: node4	Num slots: 3	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 3 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [17557,1] App: 0 Process rank: 11 Bound: N/A
+
+ =============================================================
+node1
+node1
+node1
+node3
+node3
+node4
+node4
+node3
+node2
+node4
+node2
+node2

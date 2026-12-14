@@ -1,0 +1,26 @@
+{
+  "world_size": 2,
+  "log_level": "info",
+  "participants": [
+    {
+      "rank": 0,
+      "kind": "classical",
+      "backend": "none"
+    },
+    {
+      "rank": 1,
+      "kind": "quantum",
+      "backend": "mock_device",
+      "qrank": 0
+    }
+  ],
+  "mock_device": {
+    "latency_us": 200.0,
+    "jitter_us": 20.0,
+    "bandwidth_mbps": 1000.0,
+    "error_rate": 0.0,
+    "seed": 7,
+    "use_simulator": true,
+    "n_qubits": 8
+  }
+}

@@ -1,0 +1,13 @@
+# Python-only dependencies for the evaluation analysis, figure generation, and
+# the optional Qiskit Aer simulator adapter.
+# Requires Python >= 3.10.  MPI, GCC, CMake, and Ninja are system dependencies
+# and cannot be installed by pip; see ENVIRONMENT.md and requirements-system.txt.
+#
+# Tested with OpenMPI 4.1.2, GCC 11.4.0, CMake 3.22.1, Ninja 1.10.1,
+# Python 3.10.12, NumPy 2.2.6, Matplotlib 3.10.9, Qiskit 1.4.6,
+# and Qiskit Aer 0.17.2.  Qiskit is only exercised by the optional Aer adapter,
+# but is included here so one Python install reproduces every path.
+numpy==2.2.6
+matplotlib==3.10.9
+qiskit==1.4.6
+qiskit-aer==0.17.2

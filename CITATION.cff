@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use MPI-Q, please cite this software and the accompanying paper."
+title: "MPI-Q: An MPI-Based Runtime for In-Job Classical–Quantum Workloads"
+version: 3.2.0
+date-released: 2026-12-12
+license: GPL-3.0-only
+repository-code: "https://github.com/SchordingersDogCat/MPI-Q"
+abstract: >-
+  MPI-Q is an MPI-based hybrid programming model for classical-quantum
+  applications. It adds hybrid classical and quantum ranks, communicator
+  participant tables, task/result exchange, and a backend abstraction for
+  simulators, mock devices, and device-plugin adapters (validated by a test
+  adapter) to an ordinary MPI communicator. MPI performs all communication; MPI-Q does not implement a
+  transport. The library supports an MPI-Q-owned lifetime with MPIQ_Init and a
+  caller-owned lifetime with MPIQ_Init_mpi(MPI_Comm). Version 3.2.0 adds the
+  standard weak/strong scaling scripts and the two-/three-/four-VM TCP
+  deployment runbook used in the SPE study.
+authors:
+  - family-names: Wang
+    given-names: Feng
+  - family-names: Wang
+    given-names: Junchao
+  - family-names: Wang
+    given-names: Zeyuan
+  - family-names: Li
+    given-names: Lei
+  - family-names: Lian
+    given-names: Hang
+  - family-names: Fei
+    given-names: Yangyang
+  - family-names: Yao
+    given-names: Jinyang
+  - family-names: Qi
+    given-names: Xuyan
+  - family-names: Liu
+    given-names: Fudong
+  - family-names: Hou
+    given-names: Yifan
+  - family-names: Shan
+    given-names: Zheng

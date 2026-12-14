@@ -1,0 +1,3 @@
+suite correctness app=qaoa workers=1 rounds=1 shots_target=13860000 shots_per_worker_min=13860000 shots_per_worker_max=13860000 shots_total=13860000 zero=0 one=0 other=0 bv_ok=0 bv_total=0 best_cut=12 exact_cut=12 optimal=4706000 cut_mean=10.406697
+suite worker phase task=1 compute_ms=660.741979 compute_end_ms=123950915.867538 recv_done_ms=123950255.120332 ready_ms=123950915.968752
+suite controller phase eval=0 first_task=1 n_tasks=1 total_ms=661.417427 build_ms=0.032357 post_ms=0.008779 wait_ms=661.130778 parse_ms=0.245513 post_end_ms=123950255.065023 wait_end_ms=123950916.195801

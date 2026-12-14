@@ -1,0 +1,4 @@
+raw sampling round 0: total=13860000 expected=13860000 task_bytes=0 distinct=2 elapsed=338.181ms
+raw sampling round 1: total=13860000 expected=13860000 task_bytes=0 distinct=2 elapsed=334.826ms
+raw sampling round 2: total=13860000 expected=13860000 task_bytes=0 distinct=2 elapsed=360.589ms
+raw sampling round 3: total=13860000 expected=13860000 task_bytes=0 distinct=2 elapsed=340.491ms

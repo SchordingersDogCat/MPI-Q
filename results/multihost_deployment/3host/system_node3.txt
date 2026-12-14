@@ -1,0 +1,8 @@
+hostname=node3
+8
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       289Mi        13Gi       2.0Mi       1.7Gi        14Gi
+mpirun (Open MPI) 4.1.2
+
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.0.0.3/20 metric 100 fe80::3/64 

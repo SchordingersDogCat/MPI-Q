@@ -1,0 +1,7 @@
+suite correctness app=ghz workers=5 rounds=1 shots_target=13860000 shots_per_worker_min=2772000 shots_per_worker_max=2772000 shots_total=13860000 zero=6930812 one=6929188 other=0 bv_ok=0 bv_total=0 best_cut=0 exact_cut=20 optimal=0 cut_mean=0.000000
+suite worker phase task=1 compute_ms=303.193288 compute_end_ms=124265520.532895 recv_done_ms=124265217.338318 ready_ms=124265520.536201
+suite worker phase task=2 compute_ms=311.505975 compute_end_ms=124265528.819873 recv_done_ms=124265217.312727 ready_ms=124265528.823873
+suite worker phase task=3 compute_ms=285.320676 compute_end_ms=124265502.637650 recv_done_ms=124265217.315844 ready_ms=124265502.640519
+suite worker phase task=4 compute_ms=282.885553 compute_end_ms=124265500.197175 recv_done_ms=124265217.310528 ready_ms=124265500.200362
+suite worker phase task=5 compute_ms=301.993306 compute_end_ms=124265519.333461 recv_done_ms=124265217.339022 ready_ms=124265519.337541
+suite controller phase eval=0 first_task=1 n_tasks=5 total_ms=311.646376 build_ms=0.046521 post_ms=0.033108 wait_ms=311.562519 parse_ms=0.004228 post_end_ms=124265217.293186 wait_end_ms=124265528.855705

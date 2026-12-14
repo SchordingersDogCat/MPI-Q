@@ -1,0 +1,66 @@
+ Data for JOB [63875,1] offset 0 Total slots allocated 12
+
+ ========================   JOB MAP   ========================
+
+ Data for node: node1	Num slots: 6	Max slots: 0	Num procs: 6
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 0 Bound: socket 0[core 0[hwt 0]]:[B/././././././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 2 Bound: socket 0[core 1[hwt 0]]:[./B/./././././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 4 Bound: socket 0[core 2[hwt 0]]:[././B/././././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 6 Bound: socket 0[core 3[hwt 0]]:[./././B/./././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 8 Bound: socket 0[core 4[hwt 0]]:[././././B/././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 10 Bound: socket 0[core 5[hwt 0]]:[./././././B/./.]
+
+ Data for node: node2	Num slots: 6	Max slots: 0	Num procs: 6
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 3 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 5 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 9 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 11 Bound: N/A
+
+ =============================================================
+ Data for JOB [63875,1] offset 0 Total slots allocated 12
+
+ ========================   JOB MAP   ========================
+
+ Data for node: node1	Num slots: 6	Max slots: 0	Num procs: 6
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 10 Bound: N/A
+
+ Data for node: node2	Num slots: 6	Max slots: 0	Num procs: 6
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 1 Bound: socket 0[core 0[hwt 0]]:[B/././././././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 3 Bound: socket 0[core 1[hwt 0]]:[./B/./././././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 5 Bound: socket 0[core 2[hwt 0]]:[././B/././././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 7 Bound: socket 0[core 3[hwt 0]]:[./././B/./././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 9 Bound: socket 0[core 4[hwt 0]]:[././././B/././.]
+ 	Process OMPI jobid: [63875,1] App: 0 Process rank: 11 Bound: socket 0[core 5[hwt 0]]:[./././././B/./.]
+
+ =============================================================
+node1
+node1
+node1
+node1
+node1
+[node1:14509] MCW rank 4 bound to socket 0[core 2[hwt 0]]: [././B/././././.]
+[node1:14509] MCW rank 6 bound to socket 0[core 3[hwt 0]]: [./././B/./././.]
+[node1:14509] MCW rank 8 bound to socket 0[core 4[hwt 0]]: [././././B/././.]
+[node1:14509] MCW rank 10 bound to socket 0[core 5[hwt 0]]: [./././././B/./.]
+[node1:14509] MCW rank 0 bound to socket 0[core 0[hwt 0]]: [B/././././././.]
+[node1:14509] MCW rank 2 bound to socket 0[core 1[hwt 0]]: [./B/./././././.]
+node1
+[node2:13772] MCW rank 11 bound to socket 0[core 5[hwt 0]]: [./././././B/./.]
+node2
+[node2:13772] MCW rank 1 bound to socket 0[core 0[hwt 0]]: [B/././././././.]
+node2
+[node2:13772] MCW rank 3 bound to socket 0[core 1[hwt 0]]: [./B/./././././.]
+node2
+[node2:13772] MCW rank 5 bound to socket 0[core 2[hwt 0]]: [././B/././././.]
+node2
+[node2:13772] MCW rank 7 bound to socket 0[core 3[hwt 0]]: [./././B/./././.]
+node2
+[node2:13772] MCW rank 9 bound to socket 0[core 4[hwt 0]]: [././././B/././.]
+node2

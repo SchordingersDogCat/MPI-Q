@@ -1,0 +1,41 @@
+Test project /path/to/MPI-Q/build-cmake
+      Start  1: core
+ 1/18 Test  #1: core .............................   Passed    0.47 sec
+      Start  2: backend
+ 2/18 Test  #2: backend ..........................   Passed    0.00 sec
+      Start  3: errors
+ 3/18 Test  #3: errors ...........................   Passed    0.44 sec
+      Start  4: ghz
+ 4/18 Test  #4: ghz ..............................   Passed    0.00 sec
+      Start  5: json_export
+ 5/18 Test  #5: json_export ......................   Passed    0.00 sec
+      Start  6: collectives4
+ 6/18 Test  #6: collectives4 .....................   Passed    0.42 sec
+      Start  7: collectives4_hybrid
+ 7/18 Test  #7: collectives4_hybrid ..............   Passed    0.42 sec
+      Start  8: hello2
+ 8/18 Test  #8: hello2 ...........................   Passed    0.40 sec
+      Start  9: backend_switch_sim
+ 9/18 Test  #9: backend_switch_sim ...............   Passed    0.40 sec
+      Start 10: backend_switch_mock
+10/18 Test #10: backend_switch_mock ..............   Passed    0.41 sec
+      Start 11: vqe_hybrid
+11/18 Test #11: vqe_hybrid .......................   Passed    0.43 sec
+      Start 12: sampling_hybrid
+12/18 Test #12: sampling_hybrid ..................   Passed    0.43 sec
+      Start 13: mock_device_demo
+13/18 Test #13: mock_device_demo .................   Passed    0.40 sec
+      Start 14: embedding_mpi
+14/18 Test #14: embedding_mpi ....................   Passed    0.42 sec
+      Start 15: attach_mpi
+15/18 Test #15: attach_mpi .......................   Passed    0.40 sec
+      Start 16: sampling_shadow
+16/18 Test #16: sampling_shadow ..................   Passed    0.45 sec
+      Start 17: vqe_shadow
+17/18 Test #17: vqe_shadow .......................   Passed    0.44 sec
+      Start 18: device_plugin
+18/18 Test #18: device_plugin ....................   Passed    0.39 sec
+
+100% tests passed out of 18
+
+Total Test time (real) =   6.35 sec

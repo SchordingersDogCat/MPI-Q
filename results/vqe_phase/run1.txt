@@ -1,0 +1,6 @@
+ansatz_qubits=10 layers=12 iters=200
+state_prep_ms=0.356815
+terms=0 total_ms=0.333727 term_ms=-0.023088
+terms=1 total_ms=0.335085 term_ms=-0.021730
+terms=3 total_ms=0.351071 term_ms=-0.005744
+terms=19 total_ms=0.429583 term_ms=0.072768

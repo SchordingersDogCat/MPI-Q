@@ -1,0 +1,26 @@
+{
+  "world_size": 4,
+  "log_level": "warn",
+  "participants": [
+    {
+      "rank": 0,
+      "kind": "classical",
+      "backend": "none"
+    },
+    {
+      "rank": 1,
+      "kind": "classical",
+      "backend": "none"
+    },
+    {
+      "rank": 2,
+      "kind": "classical",
+      "backend": "none"
+    },
+    {
+      "rank": 3,
+      "kind": "classical",
+      "backend": "none"
+    }
+  ]
+}

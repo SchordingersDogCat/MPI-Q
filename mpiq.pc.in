@@ -1,0 +1,11 @@
+prefix=${pcfiledir}/../..
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: mpiq
+Description: MPI-Q hybrid programming model for classical-quantum applications
+Version: @PROJECT_VERSION@
+Libs: -L${libdir} -lmpiq
+Libs.private: -lmpi -lpthread -ldl -lm
+Cflags: -I${includedir}

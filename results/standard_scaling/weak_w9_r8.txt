@@ -1,0 +1,42 @@
+sampling: ghz_statevector_fidelity=1.000000000
+sampling: weak mode shots_per_worker=1000000 workers=8
+sampling worker phase round=0 compute_ms=31.135328 compute_end_ms=32179469.147778
+sampling worker phase round=0 compute_ms=31.934957 compute_end_ms=32179469.949590
+sampling worker phase round=0 compute_ms=32.394598 compute_end_ms=32179470.409498
+sampling worker phase round=0 compute_ms=31.432683 compute_end_ms=32179469.584843
+sampling worker phase round=0 compute_ms=29.680694 compute_end_ms=32179467.824618
+sampling round 0: total=8000000 expected=8000000 task_bytes=196 distinct=2 elapsed=32.737ms ghz_counts=pass 0=3998120 ff=4001880
+sampling phase round=0 total_ms=32.736829 build_ms=0.017779 bcast_len_ms=0.015728 bcast_task_ms=0.015205 gather_ms=32.687597 verify_ms=0.000520 gather_start_ms=32179438.023789 gather_end_ms=32179470.711386
+sampling worker phase round=0 compute_ms=32.666110 compute_end_ms=32179470.678918
+sampling worker phase round=0 compute_ms=32.636535 compute_end_ms=32179470.670080
+sampling worker phase round=0 compute_ms=32.677454 compute_end_ms=32179470.693865
+sampling worker phase round=1 compute_ms=27.994491 compute_end_ms=32179498.766922
+sampling worker phase round=1 compute_ms=29.929283 compute_end_ms=32179500.706415
+sampling worker phase round=1 compute_ms=31.070384 compute_end_ms=32179501.844492
+sampling worker phase round=1 compute_ms=32.543009 compute_end_ms=32179503.322000
+sampling worker phase round=1 compute_ms=32.613668 compute_end_ms=32179503.394952
+sampling worker phase round=1 compute_ms=29.801404 compute_end_ms=32179500.583032
+sampling round 1: total=8000000 expected=8000000 task_bytes=196 distinct=2 elapsed=32.904ms ghz_counts=pass 0=3999059 ff=4000941
+sampling phase round=1 total_ms=32.903911 build_ms=0.005043 bcast_len_ms=0.004798 bcast_task_ms=0.001601 gather_ms=32.891927 verify_ms=0.000542 gather_start_ms=32179470.769137 gather_end_ms=32179503.661064
+sampling worker phase round=1 compute_ms=32.860845 compute_end_ms=32179503.642648
+sampling worker phase round=1 compute_ms=32.243338 compute_end_ms=32179503.024579
+sampling worker phase round=2 compute_ms=32.914843 compute_end_ms=32179536.634638
+sampling worker phase round=2 compute_ms=33.553501 compute_end_ms=32179537.276488
+sampling worker phase round=2 compute_ms=33.654152 compute_end_ms=32179537.378694
+sampling worker phase round=2 compute_ms=32.006675 compute_end_ms=32179535.732116
+sampling worker phase round=2 compute_ms=33.249912 compute_end_ms=32179536.975154
+sampling worker phase round=2 compute_ms=34.619870 compute_end_ms=32179538.343148
+sampling worker phase round=2 compute_ms=35.265280 compute_end_ms=32179538.989458
+sampling worker phase round=2 compute_ms=32.127201 compute_end_ms=32179535.852595
+sampling round 2: total=8000000 expected=8000000 task_bytes=196 distinct=2 elapsed=35.301ms ghz_counts=pass 0=4001800 ff=3998200
+sampling phase round=2 total_ms=35.301069 build_ms=0.005065 bcast_len_ms=0.004915 bcast_task_ms=0.002494 gather_ms=35.287989 verify_ms=0.000606 gather_start_ms=32179503.716333 gather_end_ms=32179539.004322
+sampling worker phase round=3 compute_ms=26.551342 compute_end_ms=32179565.824952
+sampling worker phase round=3 compute_ms=28.815303 compute_end_ms=32179568.072220
+sampling worker phase round=3 compute_ms=31.612235 compute_end_ms=32179570.884020
+sampling worker phase round=3 compute_ms=32.382440 compute_end_ms=32179571.644334
+sampling worker phase round=3 compute_ms=32.417823 compute_end_ms=32179571.679677
+sampling worker phase round=3 compute_ms=32.582525 compute_end_ms=32179571.857633
+sampling worker phase round=3 compute_ms=32.615228 compute_end_ms=32179571.887038
+sampling worker phase round=3 compute_ms=31.594304 compute_end_ms=32179570.856023
+sampling round 3: total=8000000 expected=8000000 task_bytes=196 distinct=2 elapsed=32.873ms ghz_counts=pass 0=4000121 ff=3999879
+sampling phase round=3 total_ms=32.872920 build_ms=0.019045 bcast_len_ms=0.004341 bcast_task_ms=0.002311 gather_ms=32.846589 verify_ms=0.000634 gather_start_ms=32179539.079357 gather_end_ms=32179571.925946

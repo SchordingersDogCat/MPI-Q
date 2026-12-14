@@ -1,0 +1,22 @@
+sampling: ghz_statevector_fidelity=1.000000000
+sampling: weak mode shots_per_worker=1000000 workers=3
+sampling worker phase round=0 compute_ms=22.331872 compute_end_ms=32156933.516758
+sampling worker phase round=0 compute_ms=22.368533 compute_end_ms=32156933.553410
+sampling worker phase round=0 compute_ms=22.486160 compute_end_ms=32156933.671386
+sampling round 0: total=3000000 expected=3000000 task_bytes=196 distinct=2 elapsed=22.517ms ghz_counts=pass 0=1500251 ff=1499749
+sampling phase round=0 total_ms=22.516784 build_ms=0.004628 bcast_len_ms=0.003582 bcast_task_ms=0.000538 gather_ms=22.507596 verify_ms=0.000440 gather_start_ms=32156911.184346 gather_end_ms=32156933.691942
+sampling worker phase round=1 compute_ms=25.928998 compute_end_ms=32156959.679702
+sampling worker phase round=1 compute_ms=26.672006 compute_end_ms=32156960.423079
+sampling round 1: total=3000000 expected=3000000 task_bytes=196 distinct=2 elapsed=26.720ms ghz_counts=pass 0=1500132 ff=1499868
+sampling phase round=1 total_ms=26.719559 build_ms=0.004209 bcast_len_ms=0.003871 bcast_task_ms=0.000404 gather_ms=26.710508 verify_ms=0.000567 gather_start_ms=32156933.748523 gather_end_ms=32156960.459031
+sampling worker phase round=1 compute_ms=26.695875 compute_end_ms=32156960.444835
+sampling worker phase round=2 compute_ms=21.923630 compute_end_ms=32156982.446074
+sampling worker phase round=2 compute_ms=23.061941 compute_end_ms=32156983.579826
+sampling round 2: total=3000000 expected=3000000 task_bytes=196 distinct=2 elapsed=23.864ms ghz_counts=pass 0=1501781 ff=1498219
+sampling phase round=2 total_ms=23.863596 build_ms=0.005685 bcast_len_ms=0.006061 bcast_task_ms=0.000695 gather_ms=23.850636 verify_ms=0.000519 gather_start_ms=32156960.517533 gather_end_ms=32156984.368169
+sampling worker phase round=2 compute_ms=23.834725 compute_end_ms=32156984.356829
+sampling worker phase round=3 compute_ms=24.854079 compute_end_ms=32157009.283688
+sampling worker phase round=3 compute_ms=28.231574 compute_end_ms=32157012.668094
+sampling worker phase round=3 compute_ms=22.555314 compute_end_ms=32157006.985992
+sampling round 3: total=3000000 expected=3000000 task_bytes=196 distinct=2 elapsed=28.268ms ghz_counts=pass 0=1499722 ff=1500278
+sampling phase round=3 total_ms=28.267923 build_ms=0.005529 bcast_len_ms=0.004491 bcast_task_ms=0.000571 gather_ms=28.256886 verify_ms=0.000446 gather_start_ms=32156984.427694 gather_end_ms=32157012.684580

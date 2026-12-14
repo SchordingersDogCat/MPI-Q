@@ -1,0 +1,30 @@
+sampling: ghz_statevector_fidelity=1.000000000
+sampling: strong mode total_requested=13860000 total_used=13860000 shots_per_worker=2772000 workers=5
+sampling worker phase round=0 compute_ms=81.853685 compute_end_ms=32209762.439266
+sampling worker phase round=0 compute_ms=79.178721 compute_end_ms=32209759.695940
+sampling worker phase round=0 compute_ms=85.814421 compute_end_ms=32209766.306114
+sampling round 0: total=13860000 expected=13860000 task_bytes=196 distinct=2 elapsed=87.511ms ghz_counts=pass 0=6928543 ff=6931457
+sampling phase round=0 total_ms=87.510823 build_ms=0.003600 bcast_len_ms=0.003811 bcast_task_ms=0.159074 gather_ms=87.343869 verify_ms=0.000469 gather_start_ms=32209680.579693 gather_end_ms=32209767.923562
+sampling worker phase round=0 compute_ms=87.314451 compute_end_ms=32209767.901011
+sampling worker phase round=0 compute_ms=83.508828 compute_end_ms=32209764.032878
+sampling worker phase round=1 compute_ms=86.673822 compute_end_ms=32209854.674704
+sampling worker phase round=1 compute_ms=88.041439 compute_end_ms=32209856.044131
+sampling worker phase round=1 compute_ms=87.389024 compute_end_ms=32209855.389965
+sampling worker phase round=1 compute_ms=93.293834 compute_end_ms=32209861.295096
+sampling round 1: total=13860000 expected=13860000 task_bytes=196 distinct=2 elapsed=93.331ms ghz_counts=pass 0=6926890 ff=6933110
+sampling phase round=1 total_ms=93.331288 build_ms=0.004787 bcast_len_ms=0.004902 bcast_task_ms=0.000658 gather_ms=93.320485 verify_ms=0.000456 gather_start_ms=32209767.988630 gather_end_ms=32209861.309115
+sampling worker phase round=1 compute_ms=81.946024 compute_end_ms=32209849.947124
+sampling worker phase round=2 compute_ms=89.100469 compute_end_ms=32209950.595267
+sampling worker phase round=2 compute_ms=90.213336 compute_end_ms=32209951.668986
+sampling worker phase round=2 compute_ms=91.040920 compute_end_ms=32209952.455054
+sampling worker phase round=2 compute_ms=91.518025 compute_end_ms=32209952.972482
+sampling worker phase round=2 compute_ms=71.379004 compute_end_ms=32209932.794921
+sampling round 2: total=13860000 expected=13860000 task_bytes=196 distinct=2 elapsed=91.616ms ghz_counts=pass 0=6931796 ff=6928204
+sampling phase round=2 total_ms=91.615591 build_ms=0.006391 bcast_len_ms=0.005924 bcast_task_ms=0.000803 gather_ms=91.602066 verify_ms=0.000407 gather_start_ms=32209861.398203 gather_end_ms=32209953.000269
+sampling worker phase round=3 compute_ms=80.781643 compute_end_ms=32210034.037630
+sampling worker phase round=3 compute_ms=82.987150 compute_end_ms=32210036.242471
+sampling worker phase round=3 compute_ms=84.790868 compute_end_ms=32210038.043649
+sampling worker phase round=3 compute_ms=99.311926 compute_end_ms=32210052.566803
+sampling round 3: total=13860000 expected=13860000 task_bytes=196 distinct=2 elapsed=99.348ms ghz_counts=pass 0=6931179 ff=6928821
+sampling phase round=3 total_ms=99.348447 build_ms=0.008000 bcast_len_ms=0.006844 bcast_task_ms=0.001296 gather_ms=99.331803 verify_ms=0.000504 gather_start_ms=32209953.250280 gather_end_ms=32210052.582083
+sampling worker phase round=3 compute_ms=99.306408 compute_end_ms=32210052.560853

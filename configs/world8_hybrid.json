@@ -1,0 +1,57 @@
+{
+  "world_size": 8,
+  "log_level": "warn",
+  "participants": [
+    {
+      "rank": 0,
+      "kind": "classical",
+      "backend": "none"
+    },
+    {
+      "rank": 1,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 0
+    },
+    {
+      "rank": 2,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 1
+    },
+    {
+      "rank": 3,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 2
+    },
+    {
+      "rank": 4,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 3
+    },
+    {
+      "rank": 5,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 4
+    },
+    {
+      "rank": 6,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 5
+    },
+    {
+      "rank": 7,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 6
+    }
+  ],
+  "sim": {
+    "max_qubits": 20,
+    "seed": 2026
+  }
+}

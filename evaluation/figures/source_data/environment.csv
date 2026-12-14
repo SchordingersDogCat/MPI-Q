@@ -1,0 +1,22 @@
+key,value
+scope,"single host, one process per core, at least 12 available CPUs"
+timestamp_utc,2026-11-27T00:40:05Z
+online_cpus,12
+available_cpus,12
+allowed_cpus,"0,1,2,3,4,5,6,7,8,9,10,11"
+kernel,Linux 6.8.0-149-generic x86_64
+cpu_model,Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+memory_kb,8083848
+python,Python 3.10.12
+cmake,cmake version 4.4.5
+ninja,1.13.2.git.kitware.jobserver-pipe-1
+compiler,gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+sampling_shots,1000000
+sampling_rounds,default(3)
+sampling_strong_total,13860000
+pinning,rank i -> i-th allowed CPU; one rank per CPU
+occupancy protocol,fixed 12-rank MPI-Q world; active group 0..w; idle ranks w+1..11
+phase instrumentation,sampling and VQE controller/worker timestamps
+calibration cpu map,measured CPUs 1..w; shadow CPU 0 and w+1..11
+repeats,10
+workload order,alternates 2..12 and 12..2 across repeats

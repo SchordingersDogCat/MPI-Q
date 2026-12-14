@@ -1,0 +1,27 @@
+{
+  "world_size": 3,
+  "log_level": "warn",
+  "participants": [
+    {
+      "rank": 0,
+      "kind": "classical",
+      "backend": "none"
+    },
+    {
+      "rank": 1,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 0
+    },
+    {
+      "rank": 2,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 1
+    }
+  ],
+  "sim": {
+    "max_qubits": 20,
+    "seed": 2026
+  }
+}

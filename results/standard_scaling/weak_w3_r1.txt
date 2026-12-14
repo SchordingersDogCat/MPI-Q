@@ -1,0 +1,18 @@
+sampling: ghz_statevector_fidelity=1.000000000
+sampling: weak mode shots_per_worker=1000000 workers=2
+sampling worker phase round=0 compute_ms=22.159649 compute_end_ms=32150093.115631
+sampling round 0: total=2000000 expected=2000000 task_bytes=196 distinct=2 elapsed=22.474ms ghz_counts=pass 0=1000298 ff=999702
+sampling phase round=0 total_ms=22.474444 build_ms=0.002677 bcast_len_ms=0.003181 bcast_task_ms=0.001102 gather_ms=22.467175 verify_ms=0.000309 gather_start_ms=32150070.953470 gather_end_ms=32150093.420645
+sampling worker phase round=0 compute_ms=22.450841 compute_end_ms=32150093.409715
+sampling worker phase round=1 compute_ms=21.640375 compute_end_ms=32150115.126418
+sampling worker phase round=1 compute_ms=23.246253 compute_end_ms=32150116.730216
+sampling round 1: total=2000000 expected=2000000 task_bytes=196 distinct=2 elapsed=23.268ms ghz_counts=pass 0=999916 ff=1000084
+sampling phase round=1 total_ms=23.267731 build_ms=0.003898 bcast_len_ms=0.004042 bcast_task_ms=0.000627 gather_ms=23.258877 verify_ms=0.000287 gather_start_ms=32150093.482449 gather_end_ms=32150116.741326
+sampling worker phase round=2 compute_ms=22.332069 compute_end_ms=32150139.133653
+sampling worker phase round=2 compute_ms=22.267956 compute_end_ms=32150139.065858
+sampling round 2: total=2000000 expected=2000000 task_bytes=196 distinct=2 elapsed=22.355ms ghz_counts=pass 0=1000950 ff=999050
+sampling phase round=2 total_ms=22.355203 build_ms=0.003634 bcast_len_ms=0.004856 bcast_task_ms=0.000659 gather_ms=22.345633 verify_ms=0.000421 gather_start_ms=32150116.796234 gather_end_ms=32150139.141867
+sampling worker phase round=3 compute_ms=21.954924 compute_end_ms=32150161.275368
+sampling worker phase round=3 compute_ms=23.708649 compute_end_ms=32150163.028017
+sampling round 3: total=2000000 expected=2000000 task_bytes=196 distinct=2 elapsed=23.834ms ghz_counts=pass 0=999293 ff=1000707
+sampling phase round=3 total_ms=23.834269 build_ms=0.006027 bcast_len_ms=0.005684 bcast_task_ms=0.002021 gather_ms=23.820184 verify_ms=0.000353 gather_start_ms=32150139.217596 gather_end_ms=32150163.037780

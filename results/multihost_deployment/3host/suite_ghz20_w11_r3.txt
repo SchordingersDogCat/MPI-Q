@@ -1,0 +1,13 @@
+suite correctness app=ghz workers=11 rounds=1 shots_target=13860000 shots_per_worker_min=1260000 shots_per_worker_max=1260000 shots_total=13860000 zero=6932616 one=6927384 other=0 bv_ok=0 bv_total=0 best_cut=0 exact_cut=20 optimal=0 cut_mean=0.000000
+suite worker phase task=1 compute_ms=130.719248 compute_end_ms=5932724.142304 recv_done_ms=5932593.414833 ready_ms=5932724.144799
+suite worker phase task=2 compute_ms=126.944348 compute_end_ms=1460728.373315 recv_done_ms=1460601.426712 ready_ms=1460728.375557
+suite worker phase task=3 compute_ms=129.528640 compute_end_ms=5933702.652234 recv_done_ms=5933573.121894 ready_ms=5933702.654758
+suite worker phase task=4 compute_ms=130.060774 compute_end_ms=5932723.495254 recv_done_ms=5932593.432446 ready_ms=5932723.497538
+suite worker phase task=5 compute_ms=130.956535 compute_end_ms=1460732.795707 recv_done_ms=1460601.837495 ready_ms=1460732.798381
+suite worker phase task=6 compute_ms=129.006688 compute_end_ms=5933702.260823 recv_done_ms=5933573.252421 ready_ms=5933702.263405
+suite worker phase task=7 compute_ms=130.381141 compute_end_ms=5932724.204484 recv_done_ms=5932593.821505 ready_ms=5932724.206562
+suite worker phase task=8 compute_ms=131.547558 compute_end_ms=1460733.191660 recv_done_ms=1460601.642247 ready_ms=1460733.194184
+suite worker phase task=9 compute_ms=129.441798 compute_end_ms=5933702.749997 recv_done_ms=5933573.306229 ready_ms=5933702.752378
+suite worker phase task=10 compute_ms=126.545009 compute_end_ms=5932720.165712 recv_done_ms=5932593.619045 ready_ms=5932720.168927
+suite worker phase task=11 compute_ms=131.531661 compute_end_ms=1460733.163321 recv_done_ms=1460601.630219 ready_ms=1460733.165665
+suite controller phase eval=0 first_task=1 n_tasks=11 total_ms=132.100767 build_ms=0.099332 post_ms=0.299812 wait_ms=131.698097 parse_ms=0.003526 post_end_ms=5933573.305774 wait_end_ms=5933705.003871

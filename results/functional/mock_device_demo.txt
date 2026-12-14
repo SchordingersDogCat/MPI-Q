@@ -1,0 +1,3 @@
+controller: waveform task bytes=32844
+worker: mock_device tasks=1 payload_bytes=32844 total_service_us=469.8 max_service_us=469.8
+controller: round trip 0.975 ms shots=1024 counts=2

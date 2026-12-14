@@ -1,0 +1,18 @@
+sampling: ghz_statevector_fidelity=1.000000000
+sampling: weak mode shots_per_worker=1000000 workers=2
+sampling worker phase round=0 compute_ms=22.845575 compute_end_ms=32174241.951420
+sampling worker phase round=0 compute_ms=24.059264 compute_end_ms=32174243.164983
+sampling round 0: total=2000000 expected=2000000 task_bytes=196 distinct=2 elapsed=24.091ms ghz_counts=pass 0=1000298 ff=999702
+sampling phase round=0 total_ms=24.090785 build_ms=0.004420 bcast_len_ms=0.003518 bcast_task_ms=0.001255 gather_ms=24.081277 verify_ms=0.000315 gather_start_ms=32174219.105473 gather_end_ms=32174243.186750
+sampling worker phase round=1 compute_ms=22.736570 compute_end_ms=32174265.990021
+sampling worker phase round=1 compute_ms=25.972704 compute_end_ms=32174269.233412
+sampling round 1: total=2000000 expected=2000000 task_bytes=196 distinct=2 elapsed=26.007ms ghz_counts=pass 0=999916 ff=1000084
+sampling phase round=1 total_ms=26.006583 build_ms=0.004177 bcast_len_ms=0.004352 bcast_task_ms=0.000684 gather_ms=25.996970 verify_ms=0.000400 gather_start_ms=32174243.250016 gather_end_ms=32174269.246986
+sampling worker phase round=2 compute_ms=22.227721 compute_end_ms=32174291.555852
+sampling round 2: total=2000000 expected=2000000 task_bytes=196 distinct=2 elapsed=22.610ms ghz_counts=pass 0=1000950 ff=999050
+sampling phase round=2 total_ms=22.609582 build_ms=0.004221 bcast_len_ms=0.005394 bcast_task_ms=0.000924 gather_ms=22.598719 verify_ms=0.000324 gather_start_ms=32174269.314836 gather_end_ms=32174291.913555
+sampling worker phase round=2 compute_ms=22.578884 compute_end_ms=32174291.906832
+sampling round 3: total=2000000 expected=2000000 task_bytes=196 distinct=2 elapsed=21.946ms ghz_counts=pass 0=999293 ff=1000707
+sampling phase round=3 total_ms=21.946434 build_ms=0.003806 bcast_len_ms=0.004632 bcast_task_ms=0.000628 gather_ms=21.937041 verify_ms=0.000327 gather_start_ms=32174291.969742 gather_end_ms=32174313.906783
+sampling worker phase round=3 compute_ms=21.858248 compute_end_ms=32174313.831217
+sampling worker phase round=3 compute_ms=21.926722 compute_end_ms=32174313.898631

@@ -1,0 +1,11 @@
+sampling: ghz_statevector_fidelity=1.000000000
+sampling: weak mode shots_per_worker=100000 workers=7
+sampling worker phase round=0 compute_ms=2.933444 compute_end_ms=2118649.321496
+sampling worker phase round=0 compute_ms=4.357813 compute_end_ms=2118650.307080
+sampling worker phase round=0 compute_ms=4.278479 compute_end_ms=2119629.648978
+sampling worker phase round=0 compute_ms=4.660778 compute_end_ms=2118650.629341
+sampling worker phase round=0 compute_ms=4.242693 compute_end_ms=2118650.674117
+sampling round 0: total=700000 expected=700000 task_bytes=196 distinct=2 elapsed=5.334ms ghz_counts=pass 0=350432 ff=349568
+sampling phase round=0 total_ms=5.333808 build_ms=0.006702 bcast_len_ms=0.021356 bcast_task_ms=0.485813 gather_ms=4.819443 verify_ms=0.000494 gather_start_ms=2119625.838387 gather_end_ms=2119630.657830
+sampling worker phase round=0 compute_ms=4.774667 compute_end_ms=2119630.597921
+sampling worker phase round=0 compute_ms=4.362034 compute_end_ms=2119629.743450

@@ -1,0 +1,16 @@
+{
+  "world_size": 1,
+  "log_level": "info",
+  "participants": [
+    {
+      "rank": 0,
+      "kind": "quantum",
+      "backend": "sim",
+      "qrank": 0
+    }
+  ],
+  "sim": {
+    "max_qubits": 20,
+    "seed": 42
+  }
+}

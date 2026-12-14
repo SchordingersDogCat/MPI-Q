@@ -1,0 +1,42 @@
+[
+  {
+    "app": "ghz",
+    "qubits": 20,
+    "workers": 1,
+    "n": 3,
+    "shots_total": 100000,
+    "correct": 1,
+    "round_ms": 1333.578111,
+    "ci95_ms": 190.93586765407704
+  },
+  {
+    "app": "ghz",
+    "qubits": 12,
+    "workers": 11,
+    "n": 3,
+    "shots_total": 1100000,
+    "correct": 1,
+    "round_ms": 715.727075,
+    "ci95_ms": 227.59310686445042
+  },
+  {
+    "app": "qaoa",
+    "qubits": 12,
+    "workers": 1,
+    "n": 3,
+    "shots_total": 100000,
+    "correct": 1,
+    "round_ms": 626.9024843333333,
+    "ci95_ms": 516.0659927652516
+  },
+  {
+    "app": "qaoa",
+    "qubits": 12,
+    "workers": 11,
+    "n": 3,
+    "shots_total": 1100000,
+    "correct": 1,
+    "round_ms": 753.8867766666666,
+    "ci95_ms": 260.5512629042638
+  }
+]

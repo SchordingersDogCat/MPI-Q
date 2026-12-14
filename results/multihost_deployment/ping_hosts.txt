@@ -1,0 +1,6 @@
+PING node3 (10.0.0.3) 56(84) bytes of data.
+10 packets transmitted, 10 received, 0% packet loss, time 9207ms
+rtt min/avg/max/mdev = 0.167/0.194/0.211/0.012 ms
+PING node4 (10.0.0.4) 56(84) bytes of data.
+10 packets transmitted, 10 received, 0% packet loss, time 9214ms
+rtt min/avg/max/mdev = 0.178/0.203/0.225/0.015 ms

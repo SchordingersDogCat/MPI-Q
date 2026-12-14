@@ -1,0 +1,14 @@
+Connecting to host node3, port 5201
+[  5] local 10.0.0.1 port 49742 connected to 10.0.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec   518 MBytes  4.34 Gbits/sec  4199    216 KBytes       
+[  5]   1.00-2.00   sec   335 MBytes  2.81 Gbits/sec  2948    207 KBytes       
+[  5]   2.00-3.00   sec   429 MBytes  3.59 Gbits/sec  1474   2.19 MBytes       
+[  5]   3.00-4.00   sec   338 MBytes  2.83 Gbits/sec  4984    623 KBytes       
+[  5]   4.00-5.00   sec   364 MBytes  3.05 Gbits/sec  3775   1.75 MBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-5.00   sec  1.94 GBytes  3.33 Gbits/sec  17380             sender
+[  5]   0.00-5.04   sec  1.93 GBytes  3.30 Gbits/sec                  receiver
+
+iperf Done.
